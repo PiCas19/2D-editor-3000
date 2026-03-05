@@ -1,0 +1,50 @@
+package ch.supsi.os.frontend;
+
+import ch.supsi.os.backend.config.BackendModule;
+import ch.supsi.os.frontend.config.FrontendModule;
+import com.google.inject.Guice;
+import javafx.stage.Stage;
+import org.junit.jupiter.api.BeforeAll;
+import org.testfx.framework.junit5.ApplicationTest;
+
+import java.util.logging.Logger;
+
+public abstract class AbstractMainGUITest extends ApplicationTest {
+
+    protected static final int SLEEP_INTERVAL = 5000;
+
+    protected static final Logger LOGGER = Logger.getAnonymousLogger();
+
+    protected int stepNo;
+
+    @BeforeAll
+    public static void setUp() {
+        if (Boolean.getBoolean("headless")) {
+            System.setProperty("testfx.robot", "glass");
+            System.setProperty("testfx.headless", "true");
+            System.setProperty("prism.order", "sw");
+            System.setProperty("prism.text", "t2k");
+            System.setProperty("java.awt.headless", "true");
+        }
+
+    }
+
+    protected void step(final String step, final Runnable runnable) {
+        ++stepNo;
+        LOGGER.info("STEP " + stepNo + ":" + step);
+        runnable.run();
+        LOGGER.info("STEP " + stepNo + ":" + "end");
+    }
+
+    public void start(final Stage stage) throws Exception {
+        final MainFX main = new MainFX();
+        main.setInjector(Guice.createInjector(
+                new BackendModule(),
+                new FrontendModule()
+        ));
+        stage.toFront();
+        stage.setAlwaysOnTop(true);
+        main.start(stage);
+    }
+
+}

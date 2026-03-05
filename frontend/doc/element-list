@@ -1,0 +1,13 @@
+ch.supsi.os.backend.application
+ch.supsi.os.backend.config
+ch.supsi.os.backend.repository.api
+ch.supsi.os.backend.repository.exception
+ch.supsi.os.backend.repository.impl
+ch.supsi.os.backend.repository.impl.reader
+ch.supsi.os.backend.repository.impl.writer
+ch.supsi.os.backend.service.api
+ch.supsi.os.backend.service.domain
+ch.supsi.os.backend.service.domain.wrapper
+ch.supsi.os.backend.service.exception
+ch.supsi.os.backend.service.impl
+ch.supsi.os.backend.service.impl.transformation

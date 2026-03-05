@@ -1,0 +1,7 @@
+{
+  "readers": [
+    "ch.supsi.os.backend.repository.impl.reader.PBMReader",
+    "ch.supsi.os.backend.repository.impl.reader.PPMReader",
+    "ch.supsi.os.backend.repository.impl.reader.PGMReader"
+  ]
+}

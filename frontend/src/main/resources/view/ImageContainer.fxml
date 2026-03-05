@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<StackPane xmlns:fx="http://javafx.com/fxml" fx:id="imageContainer" stylesheets="@/css/imagecontainer.css" fx:controller="ch.supsi.os.frontend.view.impl.ImageContainerView" style="-fx-background-color: #3c3c3c;">
+    <Label fx:id="imagePlaceholder" text="%InitTextImage" style="-fx-text-fill: white;"/>
+    <ScrollPane fx:id="scrollPane" fitToWidth="true" fitToHeight="true" pannable="true" visible="false">
+        <VBox alignment="CENTER">
+            <ImageView fx:id="imageView" preserveRatio="true"/>
+        </VBox>
+    </ScrollPane>
+</StackPane>

@@ -1,0 +1,29 @@
+{
+  "transformations": [
+    {
+      "@class": "ch.supsi.os.backend.service.impl.transformation.RotateClockwise",
+      "translationKey": "rotate_clockwise",
+      "type" : "GEOMETRIC"
+    },
+    {
+      "@class": "ch.supsi.os.backend.service.impl.transformation.RotateCounterClockwise",
+      "translationKey": "rotate_counterclockwise",
+      "type" : "GEOMETRIC"
+    },
+    {
+      "@class": "ch.supsi.os.backend.service.impl.transformation.FlipHorizontal",
+      "translationKey": "flip_horizontal",
+      "type" : "GEOMETRIC"
+    },
+    {
+      "@class": "ch.supsi.os.backend.service.impl.transformation.FlipVertical",
+      "translationKey": "flip_vertical",
+      "type" : "GEOMETRIC"
+    },
+    {
+      "@class": "ch.supsi.os.backend.service.impl.transformation.Negative",
+      "translationKey": "negative",
+      "type" : "COLOR_FILTER"
+    }
+  ]
+}

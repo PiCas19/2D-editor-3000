@@ -1,0 +1,136 @@
+/* Stile per la sidebar delle trasformazioni */
+.sidebar-menu {
+    -fx-background-color: #2C2C2C;
+    -fx-padding: 20px;
+}
+
+/* Stile per la barra delle icone */
+.icon-bar {
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 10px;
+}
+
+/* Stile per i pulsanti icona */
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 8px;
+    -fx-cursor: hand;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+}
+
+.icon-button:hover {
+    -fx-background-color: #3D3D3D;
+}
+
+.icon-button:selected {
+    -fx-background-color: #4A4A4A;
+}
+
+/* Stile per il campo di ricerca */
+.search-field {
+    -fx-background-color: #3D3D3D;
+    -fx-text-fill: #E0E0E0;
+    -fx-prompt-text-fill: #808080;
+    -fx-border-color: #1A1A1A;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px;
+}
+
+.search-field:focused {
+    -fx-border-color: #4A90E2;
+}
+
+/* Stile per lo spazio uniforme */
+.spacer {
+    -fx-pref-height: 20px;
+}
+
+/* Stile per il contenitore delle trasformazioni */
+#transformationsContainer {
+    -fx-background-color: #2C2C2C;
+    -fx-spacing: 10px;
+}
+
+/* Stile per il testo segnaposto */
+.placeholder {
+    -fx-text-fill: #808080;
+    -fx-font-style: italic;
+    -fx-alignment: center;
+    -fx-padding: 20px;
+}
+
+/* Stile per le card delle trasformazioni */
+.transformation-card {
+    -fx-background-color: #3D3D3D;
+    -fx-padding: 15px;
+    -fx-spacing: 10px;
+    -fx-alignment: center-left;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+
+.transformation-card:hover {
+    -fx-background-color: #4A4A4A;
+}
+
+/* Stile per le etichette delle trasformazioni */
+.transformation-label {
+    -fx-text-fill: #E0E0E0;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Stile per il pulsante di aggiunta */
+.add-button {
+    -fx-background-color: linear-gradient(to bottom, #565656, #464646);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-min-width: 30px;
+    -fx-min-height: 30px;
+    -fx-max-width: 30px;
+    -fx-max-height: 30px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 2);
+}
+
+.add-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #666666, #565656);
+}
+
+.add-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #464646, #363636);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 3, 0, 0, 1);
+}
+
+/* Stile per la scrollbar */
+.scroll-bar:vertical {
+    -fx-background-color: #2C2C2C;
+    -fx-pref-width: 12px;
+}
+
+.scroll-bar:vertical .thumb {
+    -fx-background-color: #4A4A4A;
+    -fx-background-radius: 6px;
+}
+
+.scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #5A5A5A;
+}
+
+.scroll-bar:vertical .increment-button,
+.scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-bar:vertical .increment-arrow,
+.scroll-bar:vertical .decrement-arrow {
+    -fx-background-color: transparent;
+}

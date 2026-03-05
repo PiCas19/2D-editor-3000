@@ -1,0 +1,55 @@
+/* Stile generale per la barra degli strumenti */
+.dark-menu-bar {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #1A1A1A;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Stile per i menu */
+.dark-menu-bar .menu {
+    -fx-background-color: transparent;
+}
+
+.dark-menu-bar .menu:hover {
+    -fx-background-color: #3D3D3D;
+}
+
+.dark-menu-bar .menu-item {
+    -fx-background-color: #2C2C2C;
+}
+
+.dark-menu-bar .menu-item:hover {
+    -fx-background-color: #4A4A4A;
+}
+
+/* Stile per il testo dei menu e degli elementi del menu */
+.dark-menu-bar .menu .label,
+.dark-menu-bar .menu-item .label {
+    -fx-text-fill: #E0E0E0;
+}
+
+/* Stile per il menu aperto */
+.dark-menu-bar .menu:showing {
+    -fx-background-color: #3D3D3D;
+}
+
+/* Stile per il menu contestuale */
+.context-menu {
+    -fx-background-color: #2C2C2C;
+    -fx-border-color: #1A1A1A;
+}
+
+/* Effetto di hover sugli elementi del menu */
+.menu-item:focused {
+    -fx-background-color: #4A4A4A;
+}
+
+/* Stile per i separatori nel menu */
+.separator {
+    -fx-background-color: #1A1A1A;
+}
+
+/* Stile per gli elementi del menu disabilitati */
+.menu-item:disabled .label {
+    -fx-opacity: 0.5;
+}

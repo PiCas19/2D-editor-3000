@@ -1,0 +1,19 @@
+{
+  "writers": [
+    {
+      "key": "ppm",
+      "description": "Portable Pixmap (PPM)",
+      "classPath": "ch.supsi.os.backend.repository.impl.writer.PPMWriter"
+    },
+    {
+      "key": "pbm",
+      "description": "Portable Bitmap (PBM)",
+      "classPath": "ch.supsi.os.backend.repository.impl.writer.PBMWriter"
+    },
+    {
+      "key": "pgm",
+      "description": "Portable Graymap (PGM)",
+      "classPath": "ch.supsi.os.backend.repository.impl.writer.PGMWriter"
+    }
+  ]
+}

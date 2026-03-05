@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="ch.supsi.os.frontend.view.impl.PipelineView"
+      fx:id="pipeline" spacing="10" styleClass="pipeline" stylesheets="@/css/pipeline.css">
+    <Label text="Pipeline" styleClass="pipeline-title"/>
+
+    <ListView fx:id="pipelineList" VBox.vgrow="ALWAYS" styleClass="pipeline-list"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="clearButton" styleClass="icon-button">
+            <graphic>
+                <StackPane>
+                    <ImageView fitWidth="24" fitHeight="24" preserveRatio="true">
+                        <Image url="@/images/recycle-bin.png"/>
+                    </ImageView>
+                </StackPane>
+            </graphic>
+        </Button>
+        <Button fx:id="executeButton" styleClass="icon-button">
+            <graphic>
+                <StackPane>
+                    <ImageView fitWidth="24" fitHeight="24" preserveRatio="true">
+                        <Image url="@/images/play.png"/>
+                    </ImageView>
+                </StackPane>
+            </graphic>
+        </Button>
+    </HBox>
+</VBox>

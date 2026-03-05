@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      styleClass="sidebar-menu"
+      stylesheets="@/css/transformations.css"
+      fx:controller="ch.supsi.os.frontend.view.impl.TransformationsView">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <HBox styleClass="icon-bar" spacing="10">
+        <ToggleButton fx:id="showAllBtn" styleClass="icon-button" onAction="#handleShowAllTransformations">
+            <graphic>
+                <ImageView fitHeight="25" fitWidth="25" pickOnBounds="true" preserveRatio="true">
+                    <Image url="@/images/alloperations.png"/>
+                </ImageView>
+            </graphic>
+        </ToggleButton>
+        <ToggleButton fx:id="showTransformationsBtn" styleClass="icon-button" onAction="#handleShowGeometricTransformations">
+            <graphic>
+                <ImageView fitHeight="25" fitWidth="25" pickOnBounds="true" preserveRatio="true">
+                    <Image url="@/images/geometricoperation.png"/>
+                </ImageView>
+            </graphic>
+        </ToggleButton>
+        <ToggleButton fx:id="showColorFiltersBtn" styleClass="icon-button" onAction="#handleShowColorFilters">
+            <graphic>
+                <ImageView fitHeight="25" fitWidth="25" pickOnBounds="true" preserveRatio="true">
+                    <Image url="@/images/colorfilter.png"/>
+                </ImageView>
+            </graphic>
+        </ToggleButton>
+    </HBox>
+
+    <Region styleClass="spacer"/>
+
+    <TextField fx:id="searchField" promptText="%Search" styleClass="search-field"/>
+
+    <Region styleClass="spacer"/>
+
+    <VBox fx:id="transformationsContainer" VBox.vgrow="ALWAYS" prefWidth="250">
+        <Label text="%TransformationText" styleClass="placeholder"/>
+    </VBox>
+</VBox>

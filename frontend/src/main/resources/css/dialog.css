@@ -1,0 +1,46 @@
+/* Stile generale per il Dialog */
+.dialog-pane {
+    -fx-background-color: #2C2C2C;
+}
+
+/* Stile per il contenuto */
+.dialog-pane .content {
+    -fx-background-color: #2C2C2C;
+    -fx-text-fill: #E0E0E0;
+    -fx-padding: 16px;
+}
+
+/* Stile per la barra dei bottoni */
+.dialog-pane .button-bar {
+    -fx-background-color: #2C2C2C;
+    -fx-padding: 8px;
+}
+
+/* Stile per i bottoni */
+.dialog-pane .button {
+    -fx-background-color: #2C2C2C;
+    -fx-text-fill: #E0E0E0;
+    -fx-border-color: #1A1A1A;
+    -fx-border-width: 1px;
+    -fx-padding: 6px 12px;
+}
+
+/* Effetto hover sui bottoni */
+.dialog-pane .button:hover {
+    -fx-background-color: #3D3D3D;
+}
+
+/* Effetto quando il bottone è premuto */
+.dialog-pane .button:pressed {
+    -fx-background-color: #4A4A4A;
+}
+
+/* Stile per le label */
+.dialog-pane .label {
+    -fx-text-fill: #E0E0E0;
+}
+
+/* Stile per elementi disabilitati */
+.dialog-pane .button:disabled {
+    -fx-opacity: 0.5;
+}

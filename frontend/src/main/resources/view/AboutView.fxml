@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:id="aboutview" stylesheets="@/css/aboutview.css">
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20; -fx-background-color: #3C3C3C;">
+            <Label fx:id="versionLabel" styleClass="info-label" />
+            <Label fx:id="buildDateLabel" styleClass="info-label" />
+
+            <VBox spacing="5">
+                <Label text="%Developers" styleClass="developers-title" />
+                <VBox fx:id="developersContainer" spacing="5" style="-fx-padding: 5;">
+                </VBox>
+            </VBox>
+        </VBox>
+    </center>
+</BorderPane>

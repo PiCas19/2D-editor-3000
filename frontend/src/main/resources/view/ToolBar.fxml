@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.BorderPane?>
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:id="toolbar"
+            stylesheets="@/css/toolbar.css"
+            fx:controller="ch.supsi.os.frontend.view.impl.ToolbarView">
+    <top>
+        <MenuBar fx:id="mainMenuBar" styleClass="dark-menu-bar">
+            <Menu text="%File" fx:id="fileMenu">
+                <MenuItem fx:id="openButton" text="%Open" userData="openImage"/>
+                <MenuItem fx:id="saveButton" text="%Save" userData="save"/>
+                <MenuItem fx:id="saveAsButton" text="%SaveAs" userData="saveAs"/>
+                <MenuItem fx:id="exitButton" text="%Exit" userData="exit"/>
+            </Menu>
+            <Menu text="%Edit" fx:id="editMenu">
+            </Menu>
+            <Menu text="%Language" fx:id="languageMenu">
+                <MenuItem fx:id="englishButton" text="%en-US" userData="en-US"/>
+                <MenuItem fx:id="italianButton" text="%it-CH" userData="it-CH"/>
+                <MenuItem fx:id="germanButton" text="%de-CH" userData="de-CH"/>
+                <MenuItem fx:id="frenchButton" text="%fr-CH" userData="fr-CH"/>
+            </Menu>
+            <Menu text="%Help" fx:id="helpMenu">
+                <MenuItem fx:id="aboutButton" text="%About" userData="openAbout"/>
+            </Menu>
+        </MenuBar>
+    </top>
+</BorderPane>
